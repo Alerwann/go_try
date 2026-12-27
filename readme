@@ -1,0 +1,23 @@
+# Mastermind (CLI Go)
+
+Implémentation en ligne de commande du jeu Mastermind en Go.
+
+## Règles du jeu
+
+- **Code secret** : 4 couleurs générées aléatoirement (doublons autorisés).
+- **Couleurs disponibles** : `Vert` (0), `Rouge` (1), `Jaune` (2), `Bleu` (3), `Orange` (4), `Blanc` (5).
+- **Essais** : 12 tentatives maximum.
+- **Indices** : à chaque tour, le jeu indique le nombre de couleurs **bien placées** et le nombre de couleurs **mal placées** (gestion des doublons en deux passes).
+- **Victoire** : trouver les 4 couleurs exactes au bon rang avant la fin des 12 essais.
+
+## Prérequis
+
+- Go (version 1.22+ recommandée, notamment pour l'itération `for range N` et `math/rand/v2`).
+- Pour installer go : https://go.dev/doc/install
+
+## Installation et lancement
+
+```bash
+git clone https://github.com/Alerwann/go_try.git
+cd <nom-du-dossier>
+go run .
